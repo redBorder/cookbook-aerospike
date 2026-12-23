@@ -1,6 +1,14 @@
 cookbook-aerospike CHANGELOG
 ===============
 
+## 1.0.0
+
+  - Miguel Negrón
+    - [86b2307] Merge pull request #8 from redBorder/improvement/#27292_remove_consul
+  - manegron
+    - [86b2307] Merge pull request #8 from redBorder/improvement/#27292_remove_consul
+    - [7a1d0cb] Remove consul dependencies
+
 ## 0.1.1
 
   - manegron
