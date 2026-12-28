@@ -1,6 +1,13 @@
 cookbook-aerospike CHANGELOG
 ===============
 
+## 1.0.1
+
+  - Miguel Negrón
+    - [0b20212] Merge pull request #9 from redBorder/feature/sbom
+  - manegron
+    - [0b20212] Generate the SBOM and the vulnerability report of each release
+
 ## 1.0.0
 
   - Miguel Negrón
