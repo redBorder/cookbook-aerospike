@@ -1,6 +1,13 @@
 cookbook-aerospike CHANGELOG
 ===============
 
+## 1.0.3
+
+  - Miguel Negrón
+    - [a7c2404] Merge pull request #14 from redBorder/improvement/#28023_actions_node24
+  - manegron
+    - [5998051] Update the pinned actions to their Node 24 versions
+
 ## 1.0.2
 
   - Miguel Negrón
