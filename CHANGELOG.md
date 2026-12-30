@@ -1,6 +1,13 @@
 cookbook-aerospike CHANGELOG
 ===============
 
+## 1.0.4
+
+  - Miguel Negrón
+    - [9575f12] Merge pull request #15 from redBorder/improvement/#28026_cookbook_sbom_deps
+  - manegron
+    - [75c24a3] Add the cookbook dependencies and the installed packages to the SBOM
+
 ## 1.0.3
 
   - Miguel Negrón
