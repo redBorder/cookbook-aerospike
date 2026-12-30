@@ -1,6 +1,13 @@
 cookbook-aerospike CHANGELOG
 ===============
 
+## 1.0.2
+
+  - Miguel Negrón
+    - [9b080b1] Merge pull request #10 from redBorder/improvement/#27985_pin_ci_tools
+  - manegron
+    - [8d905ba] Pin the CI tools and restrict the workflow token
+
 ## 1.0.1
 
   - Miguel Negrón
